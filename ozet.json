@@ -1,5 +1,5 @@
 {
-  "son_cekme": "2026-11-28T17-18-28Z",
+  "son_cekme": "2026-11-28T23-15-04Z",
   "en_cok_kalanlar": [
     {
       "sira": 1,
@@ -11,7 +11,7 @@
       "sira": 2,
       "kanal": "levo",
       "saat": 224,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 3,
@@ -23,7 +23,7 @@
       "sira": 4,
       "kanal": "wtcn",
       "saat": 167,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 5,
@@ -41,7 +41,7 @@
       "sira": 7,
       "kanal": "eray",
       "saat": 162,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 8,
@@ -52,7 +52,7 @@
     {
       "sira": 9,
       "kanal": "mithrain",
-      "saat": 154,
+      "saat": 155,
       "simdi_anasayfada": true
     },
     {
@@ -63,13 +63,13 @@
     },
     {
       "sira": 11,
-      "kanal": "nuriben",
-      "saat": 145,
-      "simdi_anasayfada": false
+      "kanal": "overrated",
+      "saat": 146,
+      "simdi_anasayfada": true
     },
     {
       "sira": 12,
-      "kanal": "overrated",
+      "kanal": "nuriben",
       "saat": 145,
       "simdi_anasayfada": false
     },
@@ -88,8 +88,8 @@
     {
       "sira": 15,
       "kanal": "kaorilol",
-      "saat": 117,
-      "simdi_anasayfada": false
+      "saat": 118,
+      "simdi_anasayfada": true
     },
     {
       "sira": 16,
@@ -113,7 +113,7 @@
       "sira": 19,
       "kanal": "frankdimes",
       "saat": 107,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 20,
@@ -136,8 +136,8 @@
     {
       "sira": 23,
       "kanal": "sercanzurna",
-      "saat": 104,
-      "simdi_anasayfada": false
+      "saat": 105,
+      "simdi_anasayfada": true
     },
     {
       "sira": 24,
@@ -191,7 +191,7 @@
       "sira": 32,
       "kanal": "barisg",
       "saat": 87,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 33,
@@ -209,13 +209,13 @@
       "sira": 35,
       "kanal": "grimnax",
       "saat": 68,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 36,
       "kanal": "purplebixi",
       "saat": 68,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 37,
@@ -226,14 +226,14 @@
     {
       "sira": 38,
       "kanal": "shilla",
-      "saat": 63,
-      "simdi_anasayfada": false
+      "saat": 64,
+      "simdi_anasayfada": true
     },
     {
       "sira": 39,
       "kanal": "omeredic",
-      "saat": 63,
-      "simdi_anasayfada": false
+      "saat": 64,
+      "simdi_anasayfada": true
     },
     {
       "sira": 40,
@@ -273,14 +273,14 @@
     },
     {
       "sira": 46,
-      "kanal": "thetoxicparty",
+      "kanal": "hype",
       "saat": 58,
-      "simdi_anasayfada": false
+      "simdi_anasayfada": true
     },
     {
       "sira": 47,
-      "kanal": "hype",
-      "saat": 57,
+      "kanal": "thetoxicparty",
+      "saat": 58,
       "simdi_anasayfada": false
     },
     {
@@ -299,7 +299,7 @@
       "sira": 50,
       "kanal": "nemesis",
       "saat": 55,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 51,
@@ -328,8 +328,8 @@
     {
       "sira": 55,
       "kanal": "ayberk",
-      "saat": 52,
-      "simdi_anasayfada": false
+      "saat": 53,
+      "simdi_anasayfada": true
     },
     {
       "sira": 56,
@@ -363,32 +363,32 @@
     },
     {
       "sira": 61,
+      "kanal": "schneckyirl",
+      "saat": 49,
+      "simdi_anasayfada": true
+    },
+    {
+      "sira": 62,
       "kanal": "ismailemre",
       "saat": 49,
       "simdi_anasayfada": false
     },
     {
-      "sira": 62,
+      "sira": 63,
       "kanal": "haddzy",
       "saat": 48,
       "simdi_anasayfada": false
     },
     {
-      "sira": 63,
-      "kanal": "schneckyirl",
-      "saat": 48,
-      "simdi_anasayfada": false
-    },
-    {
       "sira": 64,
-      "kanal": "mistiknova",
+      "kanal": "kaijiri",
       "saat": 47,
-      "simdi_anasayfada": false
+      "simdi_anasayfada": true
     },
     {
       "sira": 65,
-      "kanal": "kaijiri",
-      "saat": 46,
+      "kanal": "mistiknova",
+      "saat": 47,
       "simdi_anasayfada": false
     },
     {
@@ -417,31 +417,31 @@
     },
     {
       "sira": 70,
+      "kanal": "irlandas",
+      "saat": 44,
+      "simdi_anasayfada": true
+    },
+    {
+      "sira": 71,
       "kanal": "sinsikaz",
       "saat": 44,
       "simdi_anasayfada": false
     },
     {
-      "sira": 71,
+      "sira": 72,
       "kanal": "burobir",
       "saat": 44,
       "simdi_anasayfada": false
     },
     {
-      "sira": 72,
+      "sira": 73,
       "kanal": "hazretiyasuo",
       "saat": 44,
       "simdi_anasayfada": false
     },
     {
-      "sira": 73,
-      "kanal": "funnyhoodvidz",
-      "saat": 43,
-      "simdi_anasayfada": false
-    },
-    {
       "sira": 74,
-      "kanal": "irlandas",
+      "kanal": "funnyhoodvidz",
       "saat": 43,
       "simdi_anasayfada": false
     },
@@ -533,7 +533,7 @@
       "sira": 89,
       "kanal": "zetsu",
       "saat": 33,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 90,
@@ -1019,7 +1019,7 @@
       "sira": 170,
       "kanal": "armutlol",
       "saat": 13,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 171,
@@ -1049,7 +1049,7 @@
       "sira": 175,
       "kanal": "tuqrule",
       "saat": 12,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 176,
@@ -1143,80 +1143,80 @@
     },
     {
       "sira": 191,
+      "kanal": "syztmz",
+      "saat": 10,
+      "simdi_anasayfada": true
+    },
+    {
+      "sira": 192,
       "kanal": "wandays",
       "saat": 10,
       "simdi_anasayfada": false
     },
     {
-      "sira": 192,
+      "sira": 193,
       "kanal": "bufavo",
       "saat": 10,
       "simdi_anasayfada": false
     },
     {
-      "sira": 193,
+      "sira": 194,
       "kanal": "cureshotkick",
       "saat": 10,
       "simdi_anasayfada": false
     },
     {
-      "sira": 194,
+      "sira": 195,
       "kanal": "orendasu",
       "saat": 10,
       "simdi_anasayfada": false
     },
     {
-      "sira": 195,
+      "sira": 196,
       "kanal": "muratabigf",
       "saat": 10,
       "simdi_anasayfada": false
     },
     {
-      "sira": 196,
+      "sira": 197,
       "kanal": "zeitnot",
       "saat": 10,
       "simdi_anasayfada": false
     },
     {
-      "sira": 197,
+      "sira": 198,
       "kanal": "pristagna",
       "saat": 10,
       "simdi_anasayfada": false
     },
     {
-      "sira": 198,
+      "sira": 199,
       "kanal": "jackzback",
       "saat": 10,
       "simdi_anasayfada": false
     },
     {
-      "sira": 199,
+      "sira": 200,
       "kanal": "rhupsi",
       "saat": 10,
       "simdi_anasayfada": false
     },
     {
-      "sira": 200,
+      "sira": 201,
       "kanal": "wasabi",
       "saat": 10,
       "simdi_anasayfada": false
     },
     {
-      "sira": 201,
+      "sira": 202,
       "kanal": "berkriptepe",
       "saat": 10,
       "simdi_anasayfada": false
     },
     {
-      "sira": 202,
+      "sira": 203,
       "kanal": "zerasophia",
       "saat": 10,
-      "simdi_anasayfada": false
-    },
-    {
-      "sira": 203,
-      "kanal": "syztmz",
-      "saat": 9,
       "simdi_anasayfada": false
     },
     {
@@ -1365,115 +1365,115 @@
     },
     {
       "sira": 228,
+      "kanal": "16arbey",
+      "saat": 8,
+      "simdi_anasayfada": true
+    },
+    {
+      "sira": 229,
       "kanal": "zedxsmurf",
       "saat": 8,
       "simdi_anasayfada": false
     },
     {
-      "sira": 229,
+      "sira": 230,
       "kanal": "vvelorya",
       "saat": 8,
       "simdi_anasayfada": false
     },
     {
-      "sira": 230,
+      "sira": 231,
       "kanal": "osman123",
       "saat": 8,
       "simdi_anasayfada": false
     },
     {
-      "sira": 231,
+      "sira": 232,
       "kanal": "shrbrk",
       "saat": 8,
       "simdi_anasayfada": false
     },
     {
-      "sira": 232,
+      "sira": 233,
       "kanal": "demodetv",
       "saat": 8,
       "simdi_anasayfada": false
     },
     {
-      "sira": 233,
+      "sira": 234,
       "kanal": "kingcondor",
       "saat": 8,
       "simdi_anasayfada": false
     },
     {
-      "sira": 234,
+      "sira": 235,
       "kanal": "kaneljoseph",
       "saat": 8,
       "simdi_anasayfada": false
     },
     {
-      "sira": 235,
+      "sira": 236,
       "kanal": "tolgapesen",
       "saat": 7,
       "simdi_anasayfada": false
     },
     {
-      "sira": 236,
+      "sira": 237,
       "kanal": "2xciv",
       "saat": 7,
       "simdi_anasayfada": false
     },
     {
-      "sira": 237,
+      "sira": 238,
       "kanal": "denizaksoytv",
       "saat": 7,
       "simdi_anasayfada": false
     },
     {
-      "sira": 238,
+      "sira": 239,
       "kanal": "oscar",
       "saat": 7,
       "simdi_anasayfada": false
     },
     {
-      "sira": 239,
+      "sira": 240,
       "kanal": "maxholloway",
       "saat": 7,
       "simdi_anasayfada": false
     },
     {
-      "sira": 240,
+      "sira": 241,
       "kanal": "adiofreak",
       "saat": 7,
       "simdi_anasayfada": false
     },
     {
-      "sira": 241,
+      "sira": 242,
       "kanal": "ryda",
       "saat": 7,
       "simdi_anasayfada": false
     },
     {
-      "sira": 242,
+      "sira": 243,
       "kanal": "talatim",
       "saat": 7,
       "simdi_anasayfada": false
     },
     {
-      "sira": 243,
+      "sira": 244,
       "kanal": "cigkoftecicift",
       "saat": 7,
       "simdi_anasayfada": false
     },
     {
-      "sira": 244,
+      "sira": 245,
       "kanal": "tjr",
       "saat": 7,
       "simdi_anasayfada": false
     },
     {
-      "sira": 245,
-      "kanal": "oguzkhand",
-      "saat": 7,
-      "simdi_anasayfada": false
-    },
-    {
       "sira": 246,
-      "kanal": "16arbey",
+      "kanal": "oguzkhand",
       "saat": 7,
       "simdi_anasayfada": false
     },
@@ -2243,7 +2243,7 @@
       "sira": 374,
       "kanal": "berkanlol",
       "saat": 3,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 375,
@@ -2879,7 +2879,7 @@
       "sira": 480,
       "kanal": "deepak",
       "saat": 2,
-      "simdi_anasayfada": true
+      "simdi_anasayfada": false
     },
     {
       "sira": 481,
@@ -4374,6 +4374,12 @@
       "kanal": "melisbilenler",
       "saat": 1,
       "simdi_anasayfada": false
+    },
+    {
+      "sira": 730,
+      "kanal": "rishexoxo",
+      "saat": 1,
+      "simdi_anasayfada": true
     }
   ],
   "wasabi": {
@@ -4409,7 +4415,7 @@
       "ilk": "2026-10-07T15-25-26Z",
       "saat": 167,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "kyootbot": {
       "kanal": "kyootbot",
@@ -4430,14 +4436,14 @@
       "ilk": "2026-10-07T15-25-26Z",
       "saat": 107,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "levo": {
       "kanal": "levo",
       "ilk": "2026-10-07T15-25-26Z",
       "saat": 224,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "nuriben": {
       "kanal": "nuriben",
@@ -4472,14 +4478,14 @@
       "ilk": "2026-10-07T15-25-26Z",
       "saat": 68,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "kaorilol": {
       "kanal": "kaorilol",
       "ilk": "2026-10-07T15-25-26Z",
-      "saat": 117,
-      "son": "2026-11-24T18-34-55Z",
-      "simdi": false
+      "saat": 118,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     },
     "berkebiceps": {
       "kanal": "berkebiceps",
@@ -4528,7 +4534,7 @@
       "ilk": "2026-10-07T17-17-15Z",
       "saat": 162,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "ffsokol": {
       "kanal": "ffsokol",
@@ -4540,9 +4546,9 @@
     "kaijiri": {
       "kanal": "kaijiri",
       "ilk": "2026-10-07T17-17-15Z",
-      "saat": 46,
-      "son": "2026-11-27T17-08-51Z",
-      "simdi": false
+      "saat": 47,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     },
     "lynxcerezlol": {
       "kanal": "lynxcerezlol",
@@ -4591,7 +4597,7 @@
       "ilk": "2026-10-07T18-10-11Z",
       "saat": 87,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "pqueen": {
       "kanal": "pqueen",
@@ -4603,9 +4609,9 @@
     "hype": {
       "kanal": "hype",
       "ilk": "2026-10-07T19-09-39Z",
-      "saat": 57,
-      "son": "2026-11-26T04-39-10Z",
-      "simdi": false
+      "saat": 58,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     },
     "haddzy": {
       "kanal": "haddzy",
@@ -4626,7 +4632,7 @@
       "ilk": "2026-10-07T19-09-39Z",
       "saat": 33,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "jahrein": {
       "kanal": "jahrein",
@@ -4680,30 +4686,30 @@
     "overrated": {
       "kanal": "overrated",
       "ilk": "2026-10-07T22-07-09Z",
-      "saat": 145,
-      "son": "2026-11-26T23-26-02Z",
-      "simdi": false
+      "saat": 146,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     },
     "schneckyirl": {
       "kanal": "schneckyirl",
       "ilk": "2026-10-07T22-07-09Z",
-      "saat": 48,
-      "son": "2026-11-26T23-26-02Z",
-      "simdi": false
+      "saat": 49,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     },
     "shilla": {
       "kanal": "shilla",
       "ilk": "2026-10-07T22-07-09Z",
-      "saat": 63,
-      "son": "2026-11-20T22-55-33Z",
-      "simdi": false
+      "saat": 64,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     },
     "omeredic": {
       "kanal": "omeredic",
       "ilk": "2026-10-07T23-06-05Z",
-      "saat": 63,
-      "son": "2026-11-28T00-57-56Z",
-      "simdi": false
+      "saat": 64,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     },
     "aydamiyy": {
       "kanal": "aydamiyy",
@@ -4743,9 +4749,9 @@
     "syztmz": {
       "kanal": "syztmz",
       "ilk": "2026-10-08T00-10-46Z",
-      "saat": 9,
-      "son": "2026-11-25T22-06-00Z",
-      "simdi": false
+      "saat": 10,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     },
     "serappuasmr": {
       "kanal": "serappuasmr",
@@ -5102,7 +5108,7 @@
       "ilk": "2026-10-08T14-11-05Z",
       "saat": 68,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "euryel": {
       "kanal": "euryel",
@@ -5137,7 +5143,7 @@
       "ilk": "2026-10-08T16-10-36Z",
       "saat": 55,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "yigitdilaver": {
       "kanal": "yigitdilaver",
@@ -5191,9 +5197,9 @@
     "ayberk": {
       "kanal": "ayberk",
       "ilk": "2026-10-08T19-09-30Z",
-      "saat": 52,
-      "son": "2026-11-28T00-57-56Z",
-      "simdi": false
+      "saat": 53,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     },
     "zgocbrayt": {
       "kanal": "zgocbrayt",
@@ -5352,9 +5358,9 @@
     "sercanzurna": {
       "kanal": "sercanzurna",
       "ilk": "2026-10-09T13-12-20Z",
-      "saat": 104,
-      "son": "2026-11-28T00-57-56Z",
-      "simdi": false
+      "saat": 105,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     },
     "sonnyreeves": {
       "kanal": "sonnyreeves",
@@ -5429,9 +5435,9 @@
     "irlandas": {
       "kanal": "irlandas",
       "ilk": "2026-10-09T23-07-21Z",
-      "saat": 43,
-      "son": "2026-11-26T23-26-02Z",
-      "simdi": false
+      "saat": 44,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     },
     "mistiknova": {
       "kanal": "mistiknova",
@@ -5569,8 +5575,8 @@
     "mithrain": {
       "kanal": "mithrain",
       "ilk": "2026-10-10T13-08-46Z",
-      "saat": 154,
-      "son": "2026-11-28T17-18-28Z",
+      "saat": 155,
+      "son": "2026-11-28T23-15-04Z",
       "simdi": true
     },
     "kingslayer": {
@@ -5872,7 +5878,7 @@
       "ilk": "2026-10-11T18-07-57Z",
       "saat": 12,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "redcorn": {
       "kanal": "redcorn",
@@ -6628,7 +6634,7 @@
       "ilk": "2026-10-17T14-15-00Z",
       "saat": 13,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "gogo": {
       "kanal": "gogo",
@@ -6920,9 +6926,9 @@
     "16arbey": {
       "kanal": "16arbey",
       "ilk": "2026-10-18T22-12-56Z",
-      "saat": 7,
-      "son": "2026-11-26T23-26-02Z",
-      "simdi": false
+      "saat": 8,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     },
     "pionarq": {
       "kanal": "pionarq",
@@ -7706,7 +7712,7 @@
       "ilk": "2026-10-23T22-20-10Z",
       "saat": 3,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "hatexfps": {
       "kanal": "hatexfps",
@@ -9288,7 +9294,7 @@
       "ilk": "2026-11-15T07-27-28Z",
       "saat": 2,
       "son": "2026-11-28T17-18-28Z",
-      "simdi": true
+      "simdi": false
     },
     "cyhunncsgo": {
       "kanal": "cyhunncsgo",
@@ -9485,6 +9491,13 @@
       "saat": 1,
       "son": "2026-11-28T08-43-30Z",
       "simdi": false
+    },
+    "rishexoxo": {
+      "kanal": "rishexoxo",
+      "ilk": "2026-11-28T23-15-04Z",
+      "saat": 1,
+      "son": "2026-11-28T23-15-04Z",
+      "simdi": true
     }
   }
 }
